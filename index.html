@@ -7,14 +7,29 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="REPTRACE" />
-  <link rel="apple-touch-icon" sizes="180x180" href="reptrace-apple-touch-icon.png?v=8.9" />
+  <link rel="apple-touch-icon" sizes="180x180" href="reptrace-apple-touch-icon.png?v=gym-8.15.0" />
   <title>REPTRACE · Strength, Made Visible</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="styles.css?v=8.9">
+  <meta name="description" content="Log workouts and see your strength progress with RepTrace." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <link rel="manifest" href="manifest.json?v=gym-8.15.0">
+  <link rel="stylesheet" href="styles.css?v=gym-8.15.0">
+  <link rel="stylesheet" href="flow-local.css?v=gym-8.15.0">
+  <link rel="stylesheet" href="flow-wizard.css?v=gym-8.15.0">
+  <link rel="stylesheet" href="flow-extras.css?v=gym-8.15.0">
 </head>
 <body>
-  <div id="app"></div>
-  <script src="anatomy-data.js?v=8.9"></script>
-  <script src="app.js?v=8.9"></script>
+  <noscript><p>RepTrace needs JavaScript to log your workouts on this device.</p></noscript>
+  <div id="app" aria-busy="false"><main class="auth-shell card"><h1>Opening RepTrace…</h1><p>If this doesn’t change, reconnect and refresh.</p></main></div>
+  <script src="anatomy-data.js?v=gym-8.15.0"></script>
+  <script src="athlete-data.js?v=gym-8.15.0"></script>
+  <script src="anatomy-ui.js?v=gym-8.15.0"></script>
+  <script src="grit-consistency.js?v=gym-8.15.0" defer></script>
+  <script src="app.js?v=gym-8.15.0" defer></script>
+  <script src="flow-wizard.js?v=gym-8.15.0" defer></script>
+  <script src="exercise-demo-media.js?v=gym-8.15.0" defer></script>
+  <script src="flow-extras.js?v=gym-8.15.0" defer></script>
+  <script src="gym-local.js?v=gym-8.15.0" defer></script>
+  <script src="gym-install.js?v=gym-8.15.0" defer></script>
 </body>
 </html>

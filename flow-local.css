@@ -1,0 +1,62 @@
+.desktop-brand {display:none}
+#trial-extras:empty {display:none}
+#cloud-status {display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:0 0 10px;color:#abb4bc;font-size:12px}
+.trial-pill {display:inline-flex;padding:4px 7px;border-radius:8px;border:1px solid var(--line2);color:var(--text);font-size:10px;font-weight:800;letter-spacing:.075em}
+.flow-account-dialog {box-sizing:border-box;width:min(480px,calc(100% - 24px));padding:24px;border-radius:18px;color:var(--text);background:var(--surface);border:1px solid var(--line2)}
+.flow-account-dialog::backdrop {background:#05070aaa}
+.flow-account-dialog .secondary {margin:0 6px 8px 0}
+.flow-account-dialog p {line-height:1.5}
+.trial-lift-card,.trial-history-card {display:none}
+@media (min-width: 900px) {
+ .trial-in-app .app-shell {max-width:1500px;padding:0 32px 42px 220px;margin:0 auto}
+ .trial-in-app .nav {box-sizing:border-box;position:fixed;inset:0 auto 0 max(0px,calc((100vw - 1500px)/2));transform:none;display:flex;flex-direction:column;width:190px;height:100dvh;background:#0e1115;border-right:1px solid var(--line);border-top:0;padding:24px 14px;gap:10px}
+ .trial-in-app .desktop-brand {display:grid;gap:12px;padding:0 6px 24px;color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.1em}
+ .trial-in-app .nav button {display:flex;align-items:center;text-align:left;gap:10px;justify-content:flex-start;width:100%;min-height:46px;padding:8px 12px;font-size:14px}
+ .trial-in-app .nav-ico {margin:0;width:26px;align-content:center;text-align:center}
+ .trial-in-app .topbar {position:static;padding:28px 0 16px;background:none}
+ .trial-in-app .topbar::before {display:none}
+ .trial-in-app .topbar .reptrace-lockup {display:none}
+ .trial-in-app .topbar .brand-row {margin-bottom:12px;justify-content:space-between}
+ .trial-in-app .brand-tagline {font-size:10px}
+ .trial-in-app .title {font-size:clamp(32px,4vw,46px)}
+ .trial-in-app .content {padding:16px 0 0}
+ .trial-in-app .preview-route-home .content,.trial-in-app .preview-route-stats .content {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+ .trial-in-app .content > * {min-width:0}
+ .trial-in-app .preview-route-home .content > :is(#cloud-status,#trial-extras,.storage-warning,.active-workout-card,.home-start,.dashboard-pair,#workout-picker),
+ .trial-in-app .preview-route-stats .content > :is(#cloud-status,#trial-extras,.storage-warning,.exercise-history-card) {grid-column:1/-1}
+ .trial-in-app .preview-route-home .content .card,.trial-in-app .preview-route-stats .content .card {margin-bottom:0}
+ .trial-in-app .preview-route-home .weekly-anatomy-card {display:flex;flex-direction:column;justify-content:space-between}
+ .trial-in-app .weekly-anatomy-figure .muscle-body {width:100%;max-width:520px;margin:0}
+ .trial-in-app .weekly-anatomy-figure::after {display:none}
+ .trial-in-app .trial-lift-card,.trial-in-app .trial-history-card {display:block}
+ .trial-in-app .preview-route-live .content {max-width:780px;margin:auto}
+}
+@media(max-width:480px){.trial-in-app .brand-tagline{display:none}}
+.home-start{background:linear-gradient(105deg,var(--accent),color-mix(in srgb,var(--accent) 83%,#fff))}
+.workout-figure-head{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:1px 3px 7px;color:var(--muted);font-size:.76rem;font-weight:760}
+.workout-figure-head select{font:inherit;color:var(--text);background:var(--surface2);border:1px solid var(--line2);border-radius:9px;min-height:38px;padding:4px 8px;max-width:55%}
+.workout-figure-hint{font-size:.82rem;color:var(--muted);padding:0 4px;margin:5px 0 9px}
+.workout-dialog{width:min(420px,calc(100% - 28px));max-height:87dvh;box-sizing:border-box;border:1px solid var(--line2);border-radius:18px;background:var(--surface);color:var(--text);padding:20px}
+.workout-dialog::backdrop{background:#05080cbb}
+.workout-dialog h2{margin:0 0 9px;font-size:1.35rem}
+.workout-dialog p{font-size:.92rem;color:var(--muted);line-height:1.45}
+.workout-dialog p:empty{display:none}
+.workout-dialog .workout-dialog-error{color:var(--bad)}
+.workout-dialog-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:16px}
+.workout-dialog-actions button{margin:0;min-height:46px;width:100%}
+.workout-dialog-field{display:grid;gap:5px;margin:10px 0;color:var(--muted);font-size:.86rem;font-weight:700}
+.workout-dialog-field input{background:var(--surface2);color:var(--text);padding:8px;border-radius:8px;border:1px solid var(--line2);min-height:44px;font-size:16px}
+.workout-rest-finish{display:block;width:100%;margin-top:12px}
+.workout-queue-list{padding:0;margin:4px 0 0;list-style:none}
+.workout-queue .queue-hint{margin:2px 0 9px}
+.workout-queue .queue-move{width:44px;height:44px}
+.workout-queue .queue-next{border-left:2px solid var(--accent);padding-left:9px}
+.queue-status{color:var(--accent);font-size:.67rem;font-weight:800;margin-left:5px;white-space:nowrap}
+.queue-done{margin-top:10px;color:var(--muted);font-size:.87rem}
+.queue-done summary{cursor:pointer;min-height:40px;align-content:center}
+.queue-done ul{list-style:none;margin:0;padding:0}
+.queue-done li{display:flex;justify-content:space-between;gap:8px;margin:4px 0}
+.workout-queue .queue-actions{justify-content:flex-end}
+
+#cloud-status:not([data-warning]){display:none}
+.preview-route-live #cloud-status[data-warning]{display:block}
